@@ -2,10 +2,21 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>Music Garden</title>
-    <script type="module" crossorigin src="./assets/index-DFhicc04.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BPBapAow.css">
+    <meta name="description" content="An instrument you can't play wrong: tap anywhere, and the garden turns it into calm music." />
+    <!-- What a shared link shows in chat apps and social sites; the picture needs a full address. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Music Garden" />
+    <meta property="og:description" content="An instrument you can't play wrong: tap anywhere, and the garden turns it into calm music." />
+    <meta property="og:url" content="https://tc504.github.io/music-garden/" />
+    <meta property="og:image" content="https://tc504.github.io/music-garden/preview.png" />
+    <meta property="og:image:width" content="1260" />
+    <meta property="og:image:height" content="1000" />
+    <meta property="og:image:alt" content="A night garden with glowing flowers under the words Music Garden" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="./assets/index-DNfQe4oR.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BY57n8lD.css">
   </head>
   <body>
     <canvas id="garden"></canvas>
@@ -20,6 +31,7 @@
         <li><canvas data-icon="moon" aria-hidden="true"></canvas>Sleep</li>
       </ul>
       <p class="start">Tap anywhere to begin</p>
+      <p id="silent-hint" hidden>No sound? Check the silent switch on the side of your iPhone.</p>
     </div>
 
     <p id="notice" hidden></p>
@@ -248,10 +260,12 @@
         </div>
       </form>
       <p id="saves-status" role="status"></p>
-      <h3 class="panel-heading">Music box</h3>
-      <p class="panel-note">Record 20 seconds of planting, and send it to a friend as a link.</p>
-      <div class="share-actions">
-        <button id="record-start" type="button">Record 20 seconds</button>
+      <div id="musicbox-section">
+        <h3 class="panel-heading">Music box</h3>
+        <p class="panel-note">Record 20 seconds of planting, and send it to a friend as a link.</p>
+        <div class="share-actions">
+          <button id="record-start" type="button">Record 20 seconds</button>
+        </div>
       </div>
       <h3 class="panel-heading">Saved gardens</h3>
       <p id="saves-empty" class="panel-note">No saved gardens yet. Save one, and tap it here to come back to it.</p>
