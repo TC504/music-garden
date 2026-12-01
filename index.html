@@ -15,8 +15,8 @@
     <meta property="og:image:height" content="1000" />
     <meta property="og:image:alt" content="A night garden with glowing flowers under the words Music Garden" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="./assets/index-DNfQe4oR.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BY57n8lD.css">
+    <script type="module" crossorigin src="./assets/index-B9erIV_R.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CtkjPVP0.css">
   </head>
   <body>
     <canvas id="garden"></canvas>
@@ -317,7 +317,21 @@
       </dl>
       <div class="share-actions">
         <button id="help-restart" type="button">Show the tips again</button>
+        <button id="help-feedback" type="button">Send feedback</button>
         <button id="help-close" type="button">Got it</button>
+      </div>
+    </dialog>
+
+    <dialog id="feedback-panel" class="panel" aria-labelledby="feedback-title">
+      <h2 id="feedback-title">Send feedback</h2>
+      <p>Tell Thea what you liked, what confused you, or what you would change.</p>
+      <p class="panel-note">
+        This opens GitHub in a new tab, with a few questions ready to answer. You need a free GitHub account,
+        and what you write there can be read by anyone.
+      </p>
+      <div class="share-actions">
+        <a id="feedback-open" class="panel-link" href="https://github.com/TC504/music-garden/issues/new" target="_blank" rel="noopener">Write feedback on GitHub</a>
+        <button id="feedback-close" type="button">Close</button>
       </div>
     </dialog>
 
