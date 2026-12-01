@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Music Garden's icon: a glowing flower under a night sky, in the garden's own colors. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0720" />
+      <stop offset="0.65" stop-color="#2a1748" />
+      <stop offset="1" stop-color="#4a2a5e" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffc4dd" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#ffc4dd" stop-opacity="0" />
+    </radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#sky)" />
+  <g fill="#ffffff">
+    <circle cx="92" cy="96" r="3" opacity="0.8" />
+    <circle cx="410" cy="70" r="2.5" opacity="0.7" />
+    <circle cx="440" cy="190" r="2" opacity="0.6" />
+    <circle cx="70" cy="230" r="2" opacity="0.5" />
+    <circle cx="330" cy="120" r="2" opacity="0.6" />
+  </g>
+  <path d="M0 430 Q128 395 256 420 T512 410 V512 H0 Z" fill="#241232" />
+  <circle cx="256" cy="210" r="150" fill="url(#glow)" />
+  <g filter="url(#soft)">
+    <path d="M256 430 C252 360 262 300 256 250" stroke="#ffc4dd" stroke-width="10" fill="none" stroke-linecap="round" />
+    <path d="M256 360 C220 340 205 320 200 300 C230 305 250 325 256 350" fill="#a8f0e0" opacity="0.9" />
+    <g fill="#ffc4dd" transform="translate(256 205)">
+      <ellipse cx="0" cy="-48" rx="30" ry="46" />
+      <ellipse cx="0" cy="-48" rx="30" ry="46" transform="rotate(72)" />
+      <ellipse cx="0" cy="-48" rx="30" ry="46" transform="rotate(144)" />
+      <ellipse cx="0" cy="-48" rx="30" ry="46" transform="rotate(216)" />
+      <ellipse cx="0" cy="-48" rx="30" ry="46" transform="rotate(288)" />
+    </g>
+    <circle cx="256" cy="205" r="22" fill="#fff6c8" />
+    <circle cx="256" cy="430" r="9" fill="#ffc4dd" />
+  </g>
+</svg>
